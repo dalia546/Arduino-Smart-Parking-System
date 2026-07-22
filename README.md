@@ -1,2 +1,33 @@
-# Arduino-Smart-Parking-System
-Embedded Systems project built with Arduino Uno featuring an HC-SR04 ultrasonic sensor, I2C LCD, LEDs, and buzzer. The project calculates obstacle distance in real time and provides multi-level parking assistance through visual and audible feedback.
+
+# 🚗 Smart Parking System
+
+## Overview
+A Smart Parking Assistant built using Arduino Uno.
+
+## Components
+- Arduino Uno
+- HC-SR04 Ultrasonic Sensor
+- 16x2 LCD (I2C)
+- Red LED
+- Yellow LED
+- Green LED
+- Active Buzzer
+- Breadboard & Jumper Wires
+
+## Features
+- Measures obstacle distance.
+- Green LED = Safe.
+- Yellow LED = Warning.
+- Red LED + Buzzer = Stop.
+- Displays distance on LCD.
+
+## Technologies
+- Arduino IDE
+- C++
+- Embedded Systems
+
+## Future Improvements
+- Servo motor barrier.
+- DFPlayer Mini for voice alerts.
+- OLED display.
+- IoT monitoring.
